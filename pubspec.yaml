@@ -1,0 +1,6 @@
+name: path_mfe
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  melos: ^7.5.1

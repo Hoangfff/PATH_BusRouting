@@ -1,0 +1,8 @@
+name: path_mfe
+
+packages:
+  - apps/shell_app
+  - packages/map_feature
+  - packages/profile_feature
+  - packages/shared_core
+  - packages/vibe_feature
