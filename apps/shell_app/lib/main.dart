@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:map_feature/map_feature.dart' deferred as map_feature;
 
 void main() {
   runApp(const MyApp());

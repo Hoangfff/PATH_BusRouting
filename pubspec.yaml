@@ -1,6 +1,12 @@
 name: path_mfe
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ^3.10.7
 
 dev_dependencies:
   melos: ^7.5.1
+workspace:
+  - apps/shell_app
+  - packages/map_feature
+  - packages/profile_feature
+  - packages/shared_core
+  - packages/vibe_feature
