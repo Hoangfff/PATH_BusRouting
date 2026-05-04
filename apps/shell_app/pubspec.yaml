@@ -36,6 +36,9 @@ dependencies:
     path: ../../packages/vibe_feature
   profile_feature:
     path: ../../packages/profile_feature
+  shared_core:
+    path: ../../packages/shared_core
+  go_router: ^17.2.3
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
